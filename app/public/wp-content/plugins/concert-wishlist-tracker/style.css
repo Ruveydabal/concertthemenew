@@ -1,0 +1,143 @@
+.cwt-artist-card {
+    background-color: #f0e7f8;
+    border: 1px solid #d5c2e8;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 350px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cwt-artist-card h2 {
+    color: #51366e;
+    margin-bottom: 20px;
+}
+
+.cwt-artist-card p {
+    color: #59476b;
+    margin: 10px 0;
+}   
+.cwt-search-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px auto;
+    flex-wrap: wrap;
+}
+
+.cwt-search-form input {
+    padding: 12px;
+    border: 1px solid #d5c2e8;
+    border-radius: 8px;
+    width: 250px;
+}
+
+.cwt-search-form button {
+    background-color: #79559c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cwt-search-form button:hover {
+    background-color: #51366e;
+}
+.cwt-wishlist {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.cwt-wishlist > h2 {
+    color: #51366e;
+    text-align: center;
+}
+
+.cwt-wishlist > p {
+    text-align: center;
+    color: #59476b;
+}
+
+.cwt-wishlist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.cwt-wishlist-grid .cwt-artist-card {
+    margin: 0;
+    max-width: none;
+}
+
+.cwt-remove-button {
+    background-color: transparent;
+    color: #79559c;
+    border: 1px solid #79559c;
+    border-radius: 8px;
+    padding: 10px 20px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.cwt-remove-button:hover {
+    background-color: #79559c;
+    color: white;
+}
+
+.cwt-add-button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.cwt-albums {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.cwt-albums h2 {
+    text-align: center;
+    color: #51366e;
+    margin-bottom: 25px;
+}
+
+.cwt-album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.cwt-album-card {
+    background-color: #f0e7f8;
+    border: 1px solid #d5c2e8;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.cwt-album-card h3 {
+    color: #51366e;
+}
+
+.cwt-album-card p {
+    color: #59476b;
+}
+
+.cwt-album-cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.cwt-album-card {
+    overflow: hidden;
+}
+
+.cwt-album-card h3 {
+    margin-top: 0;
+}
